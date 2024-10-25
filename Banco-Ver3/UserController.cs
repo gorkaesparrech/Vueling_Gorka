@@ -111,57 +111,27 @@ namespace Banco_Ver3
                     switch (option)
                     {
                         case 1:
-                            Console.WriteLine("Introduce el dinero a tu cuenta");
-                            income = int.Parse(Console.ReadLine());
-                            if (income <= 0)
-                            {
-                                Console.WriteLine("La cantidad que desea introducir es invalida");
-                            }
-                            users[positionUser].Money = users[positionUser].Money + income;
-                            users[positionUser].Transaction.Add("Income = " + income);
+                            users[positionUser].Select1();
                             break;
 
                         case 2:
-                            Console.WriteLine("Saca dinero de tu cuenta");
-                            outcome = int.Parse(Console.ReadLine());
-                            if (outcome > users[positionUser].Money || outcome <= 0)
-                                Console.WriteLine("La cantidad que desea sacar no es posible");
-                            else
-                            {
-                                users[positionUser].Money = users[positionUser].Money - outcome;
-                                users[positionUser].Transaction.Add("Outcome = " + outcome);
-                            }
+                            users[positionUser].Select2();
                             break;
 
                         case 3:
-                            foreach (string num in users[positionUser].Transaction)
-                            {
-                                Console.WriteLine(num.ToString());
-                            }
+                            users[positionUser].Select3();
                             break;
 
                         case 4:
-                            foreach (string num in users[positionUser].Transaction)
-                            {
-                                if (num.StartsWith("I"))
-                                {
-                                    Console.WriteLine(num.ToString());
-                                }
-                            }
+                            users[positionUser].Select4();
                             break;
 
                         case 5:
-                            foreach (string num in users[positionUser].Transaction)
-                            {
-                                if (num.StartsWith("O"))
-                                {
-                                    Console.WriteLine(num.ToString());
-                                }
-                            }
+                            users[positionUser].Select5();
                             break;
 
                         case 6:
-                            Console.WriteLine("Dinero total: " + users[positionUser].Money);
+                            users[positionUser].Select6();
                             break;
 
                         case 7:

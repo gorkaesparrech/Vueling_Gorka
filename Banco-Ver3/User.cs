@@ -22,5 +22,66 @@ namespace Banco_Ver3
             Transaction.Add("Income = "+money);
         }
 
+
+        public void Select1()
+        {
+            float income = 0;
+            Console.WriteLine("Introduce el dinero a tu cuenta");
+            income = int.Parse(Console.ReadLine());
+            if (income <= 0)
+            {
+                Console.WriteLine("La cantidad que desea introducir es invalida");
+            }
+            Money = Money + income;
+            Transaction.Add("Income = " + income);
+        }
+
+        public void Select2()
+        {
+            float outcome;
+            Console.WriteLine("Saca dinero de tu cuenta");
+            outcome = int.Parse(Console.ReadLine());
+            if (outcome > Money || outcome <= 0)
+                Console.WriteLine("La cantidad que desea sacar no es posible");
+            else
+            {
+                Money = Money - outcome;
+                Transaction.Add("Outcome = " + outcome);
+            }
+        }
+
+        public void Select3()
+        {
+            foreach (string num in Transaction)
+            {
+                Console.WriteLine(num.ToString());
+            }
+        }
+
+        public void Select4()
+        {
+            foreach (string num in Transaction)
+            {
+                if (num.StartsWith("I"))
+                {
+                    Console.WriteLine(num.ToString());
+                }
+            }
+        }
+
+        public void Select5()
+        {
+            foreach (string num in Transaction)
+            {
+                if (num.StartsWith("O"))
+                {
+                    Console.WriteLine(num.ToString());
+                }
+            }
+        }
+        public void Select6()
+        {
+            Console.WriteLine("Dinero total: " + Money);
+        }
     }
 }
