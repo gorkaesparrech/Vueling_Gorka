@@ -5,8 +5,8 @@
         static void Main(string[] args)
         {
             UserController controller = new UserController();
-            bool session = true; //Iniciar programa
-            bool iniciarSesion = false; //Iniciar operaciones
+            bool session = true;
+            bool iniciarSesion = false;
             bool exit = false;
             bool exit2 = false;
 
