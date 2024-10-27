@@ -12,7 +12,7 @@ namespace Banco_Ver3.Herencias.Clases
         public string Estado { get; set; }
         public string Ubicacion { get; set; }
 
-        public Father(int edad, string estado, string ubi) : base()
+        public Father(string nombre, string apellido, string apellido2, int edad, string estado, string ubi) : base(nombre, apellido, apellido2)
         {
         }
 
