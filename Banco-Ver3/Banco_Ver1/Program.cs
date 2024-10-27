@@ -1,4 +1,4 @@
-﻿namespace ProyectoBancoVer1
+﻿namespace Banco_Ver3.Banco_Ver1
 {
     internal class Program
     {
