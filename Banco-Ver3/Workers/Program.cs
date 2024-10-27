@@ -1,6 +1,6 @@
-﻿using Banco_Ver3.Controlador;
+﻿using Banco_Ver3.Workers.Controlador;
 
-namespace Banco_Ver3
+namespace Banco_Ver3.Workers
 {
     internal class Program
     {
@@ -10,7 +10,7 @@ namespace Banco_Ver3
             bool session = true; //Iniciar programa
             bool iniciarSesion = false; //Iniciar operaciones
             bool exit = false;
-            
+
             /*while(exit != true)
             {*/
             controller.Selectmenu();

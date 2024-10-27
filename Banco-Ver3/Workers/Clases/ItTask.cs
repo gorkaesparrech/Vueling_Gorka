@@ -5,23 +5,24 @@ using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Banco_Ver3.Clases
+namespace Banco_Ver3.Workers.Clases
 {
     internal class ItTask
     {
         public int Id { get; set; }
+        static int ContadorId = 0;
         public string Description { get; set; }
         public string Technology { get; set; }
         public string Status { get; set; }
         public int IdWorker { get; set; }
 
-        public ItTask(int id, string description, string technology, string status, int idworker)
+        public ItTask(string description, string technology, string status)
         {
-            Id = id;
+            Id = ContadorId++;
             Description = description;
             Technology = technology;
             Status = status;
-            IdWorker = idworker;
+            IdWorker = -1;
         }
 
     }
