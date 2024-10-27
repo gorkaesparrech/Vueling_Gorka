@@ -14,9 +14,10 @@ namespace Banco_Ver3.Herencias.Clases
 
         public GrandFather(string nombre, string apellido, string apellido2)
         {
-            Nombre = nombre;
-            Apellido = apellido;
-            Apellido2 = apellido2;
+            this.Nombre = nombre;
+            this.Apellido = apellido;
+            this.Apellido2 = apellido2;
         }
+
     }
 }

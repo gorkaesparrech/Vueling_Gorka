@@ -8,11 +8,11 @@ namespace Banco_Ver3.Herencias.Clases
 {
     internal class Father : GrandFather
     {
-        public int Edad;
-        public string Estado;
-        public string Ubicacion;
+        public int Edad {  get; set; }
+        public string Estado { get; set; }
+        public string Ubicacion { get; set; }
 
-        public Father()
+        public Father(int edad, string estado, string ubi) : base()
         {
         }
 
