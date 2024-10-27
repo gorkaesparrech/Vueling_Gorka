@@ -6,7 +6,7 @@ using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Banco_Ver3
+namespace Banco_Ver3.Banco3
 {
     internal class UserController
     {
@@ -180,7 +180,7 @@ namespace Banco_Ver3
             Console.WriteLine("Dinero actual: " + users[positionUser].Money);
             return salir;
         }
-        
+
         //Salir de sessión
         public bool ExitSession()
         {
@@ -206,5 +206,5 @@ namespace Banco_Ver3
     }
 }
 
-                
+
 
