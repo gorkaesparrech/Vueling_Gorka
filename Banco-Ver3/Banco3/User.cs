@@ -5,21 +5,21 @@ using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Banco_Ver3
+namespace Banco_Ver3.Banco3
 {
     internal class User
     {
-        public string Name {  get; set; }
+        public string Name { get; set; }
         public string Pin { get; set; }
         public float Money { get; set; }
         public List<string> Transaction { get; set; } = new List<string>();
 
         public User(string name, string pins, float money)
         {
-            this.Name = name;
-            this.Pin = pins;
-            this.Money = money;
-            Transaction.Add("Income = "+money);
+            Name = name;
+            Pin = pins;
+            Money = money;
+            Transaction.Add("Income = " + money);
         }
 
 

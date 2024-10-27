@@ -1,4 +1,4 @@
-﻿namespace Banco_Ver3
+﻿namespace Banco_Ver3.Banco3
 {
     internal class Program
     {
@@ -10,7 +10,7 @@
             bool exit = false;
             bool exit2 = false;
 
-            while(exit != true)
+            while (exit != true)
             {
                 iniciarSesion = controller.SessionStart(session);
                 if (iniciarSesion)
