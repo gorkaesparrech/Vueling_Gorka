@@ -95,7 +95,7 @@ namespace Banco_Ver3.Workers.Controlador
                             break;
 
                         case 11:
-                            unlistWorker();
+                            UnlistWorker();
                             break;
                     }
                 }
@@ -526,7 +526,7 @@ namespace Banco_Ver3.Workers.Controlador
             Console.WriteLine("Presione cualquier tecla para continuar");
             Console.ReadLine();
         }
-        public void unlistWorker()
+        public void UnlistWorker()
         {
             int workerSelect;
             foreach (ItWorker worker in workers)
