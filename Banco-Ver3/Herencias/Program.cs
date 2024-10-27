@@ -1,4 +1,4 @@
-﻿namespace Banco_Ver3.Banco_Ver1
+﻿namespace Banco_Ver3.Herencias
 {
     internal class Program
     {
